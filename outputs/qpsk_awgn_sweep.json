@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "project": "SixHaven",
+    "modulation": "QPSK",
+    "channel": "AWGN",
+    "device": "cpu",
+    "total_bits_per_point": 262144,
+    "batch_size": 128,
+    "num_symbols": 1024,
+    "num_bits_per_symbol": 2,
+    "coderate": 1.0,
+    "seed": 42
+  },
+  "results": [
+    {
+      "ebno_db": -2.0,
+      "simulated_ber": 0.13077926635742188,
+      "theoretical_ber": 0.13064448852282923
+    },
+    {
+      "ebno_db": -1.0,
+      "simulated_ber": 0.10194778442382812,
+      "theoretical_ber": 0.1037590959534063
+    },
+    {
+      "ebno_db": 0.0,
+      "simulated_ber": 0.07859039306640625,
+      "theoretical_ber": 0.07864960352514255
+    },
+    {
+      "ebno_db": 1.0,
+      "simulated_ber": 0.056293487548828125,
+      "theoretical_ber": 0.05628195197654146
+    },
+    {
+      "ebno_db": 2.0,
+      "simulated_ber": 0.037845611572265625,
+      "theoretical_ber": 0.03750612835892598
+    },
+    {
+      "ebno_db": 3.0,
+      "simulated_ber": 0.02310943603515625,
+      "theoretical_ber": 0.02287840756108532
+    },
+    {
+      "ebno_db": 4.0,
+      "simulated_ber": 0.01242828369140625,
+      "theoretical_ber": 0.012500818040737556
+    },
+    {
+      "ebno_db": 5.0,
+      "simulated_ber": 0.00586700439453125,
+      "theoretical_ber": 0.0059538671477786615
+    },
+    {
+      "ebno_db": 6.0,
+      "simulated_ber": 0.002307891845703125,
+      "theoretical_ber": 0.0023882907809328075
+    },
+    {
+      "ebno_db": 7.0,
+      "simulated_ber": 0.000720977783203125,
+      "theoretical_ber": 0.0007726748153784444
+    },
+    {
+      "ebno_db": 8.0,
+      "simulated_ber": 0.000171661376953125,
+      "theoretical_ber": 0.00019090777407599314
+    },
+    {
+      "ebno_db": 9.0,
+      "simulated_ber": 4.1961669921875e-05,
+      "theoretical_ber": 3.362722841961749e-05
+    },
+    {
+      "ebno_db": 10.0,
+      "simulated_ber": 7.62939453125e-06,
+      "theoretical_ber": 3.872108215522038e-06
+    },
+    {
+      "ebno_db": 11.0,
+      "simulated_ber": 0.0,
+      "theoretical_ber": 2.6130679535751977e-07
+    },
+    {
+      "ebno_db": 12.0,
+      "simulated_ber": 0.0,
+      "theoretical_ber": 9.006010350628752e-09
+    }
+  ]
+}
